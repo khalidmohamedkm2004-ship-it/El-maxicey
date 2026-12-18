@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Masri → Español MX</title>
+<style>
+*{box-sizing:border-box}
+body{
+  margin:0;padding:24px 16px;
+  background:#10151c;color:#f4f5f7;
+  font-family:Arial,sans-serif;
+}
+main{max-width:600px;margin:35px auto}
+h1{text-align:center;font-size:27px}
+.sub{text-align:center;color:#aab2bf;margin-bottom:30px}
+label{display:block;margin:18px 0 10px;font-weight:bold}
+textarea{
+ width:100%;min-height:140px;padding:16px;
+ border-radius:13px;border:1px solid #394451;
+ background:#1b2530;color:white;font-size:17px;
+ resize:vertical;line-height:1.7;
+}
+button{
+ width:100%;padding:15px;margin-top:15px;
+ border:0;border-radius:12px;background:#4bc5a0;
+ color:#10251f;font-size:17px;font-weight:bold;
+}
+.result{
+ margin-top:22px;padding:18px;background:#1b2530;
+ border:1px solid #394451;border-radius:13px;
+ line-height:1.8;white-space:pre-wrap;
+}
+.note{text-align:center;color:#aab2bf;font-size:13px;margin-top:25px}
+</style>
+</head>
+<body>
+<main>
+<h1>Masri → Español 🇲🇽</h1>
+<p class="sub">من العامية المصرية للإسبانية المكسيكية</p>
+
+<label>اكتب بالمصري</label>
+<textarea id="source" placeholder="اكتب الجملة المصرية هنا..."></textarea>
+
+<button onclick="translateText()">ترجم للمكسيكي</button>
+
+<div id="result" class="result" hidden></div>
+<p class="note">Mexican Spanish · Natural Translation</p>
+</main>
+
+<script>
+async function translateText(){
+ const source=document.getElementById('source').value.trim();
+ const result=document.getElementById('result');
+
+ if(!source){alert('اكتب جملة الأول');return;}
+
+ result.hidden=false;
+ result.textContent='جاري الترجمة...';
+
+ result.textContent=
+ 'الواجهة جاهزة، لكن محرك الترجمة لم يتم ربطه بعد. الخطوة التالية هي إعداد اتصال آمن بـ Gemini API.';
+}
+</script>
+</body>
+</html>
